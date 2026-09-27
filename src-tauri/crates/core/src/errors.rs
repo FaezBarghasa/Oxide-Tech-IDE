@@ -68,8 +68,11 @@ pub enum OxideError {
     #[error("TLS certificate error: {message}")]
     TlsCertificateError { message: String },
 
-    #[error("CUDA error: {0}")]
-    CudaError(String),
+    #[error("Path traversal violation: {path} is outside allowed workspace jail: {jail_root}")]
+    PathJailViolation { path: PathBuf, jail_root: PathBuf },
+
+    #[error("Invalid path: {0}")]
+    InvalidPath(String),
 
     // Generic Errors
     #[error("IO error: {0}")]

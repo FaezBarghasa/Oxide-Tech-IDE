@@ -1,17 +1,17 @@
 {
   "app": "oxide-embed",
   "kind": "project-memory",
-  "project_id": "01a0c40a-2bbd-72e7-8bf2-da16f8c1591e",
+  "project_id": "01a0cf85-c6c1-7270-9f97-547fcfdcda10",
   "project_name": "Oxide-Tech-IDE",
   "schema_version": 1,
   "min_supported_schema_version": 1,
   "created_by": {
-    "oxide_embed_version": "0.3.0",
-    "timestamp": "2026-09-21T12:56:36.029864513Z"
+    "oxide_embed_version": "0.4.0",
+    "timestamp": "2026-09-23T18:27:26.017040866Z"
   },
   "updated_by": {
-    "oxide_embed_version": "0.3.0",
-    "timestamp": "2026-09-21T12:56:36.029888259Z"
+    "oxide_embed_version": "0.4.0",
+    "timestamp": "2026-09-23T18:27:26.017497980Z"
   },
   "storage": {
     "engine": "surrealdb",

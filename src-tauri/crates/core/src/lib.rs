@@ -9,6 +9,7 @@ pub mod dag;
 pub mod errors;
 pub mod forge_engine;
 pub mod harness_engine;
+pub mod jail;
 pub mod local_history;
 pub mod local_memory;
 pub mod loop_engine;
@@ -22,6 +23,7 @@ pub mod skills_engine;
 pub mod telemetry;
 pub mod worktree_manager;
 
+pub use jail::{normalize_path, WorkspaceJail};
 pub use compiler_guard::{CompilerGuard, HealingActionType, HealingSuggestion};
 pub use local_history::{LocalHistoryEngine, LocalHistoryRevision};
 
