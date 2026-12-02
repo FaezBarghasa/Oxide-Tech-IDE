@@ -8,6 +8,14 @@
 
 **Oxide Tech IDE** is a high-performance, developer-first integrated development environment built with **Tauri v2 + React 19 + Rust**. Engineered to deliver a modern, keyboard-driven development experience while serving as an advanced **Full-Stack Visual Engineering Workstation** with native tooling for **Embedded Systems (probe-rs, defmt, QEMU, SVD)**, **Slint UI**, **Embedded Graphics**, **Iced**, and **Playwright E2E**.
 
+## 📸 Visual Workstation
+
+![Oxide Tech IDE Visual Workstation](docs/assets/rustrover_visual_workstation.png)
+
+| MQTT Terminal | MCU Debugger |
+| :---: | :---: |
+| ![MQTT Terminal](docs/assets/rustrover_mqtt_terminal.png) | ![MCU Debugger](docs/assets/rustrover_mcu_debugger.png) |
+
 ---
 
 ## 🚀 Key Architectural Pillars & Features
